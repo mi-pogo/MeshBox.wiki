@@ -16,4 +16,4 @@ The control of MeshBox functions can be done in various ways:
 * Display's touchscreen
 <p>And of course, if you add any usb keyboard + mouse combo it will work by default.</p>
 
-The software engine which was chosen to power the MeshBox is Kodi, via the latest version of LibreElec distro.
+The software engine which was chosen to power the MeshBox is Kodi, via the latest version of LibreElec distro. Kodi was chosen due to its versatility, the variety of plugins which are available for it thanks to the huge community behind it.
