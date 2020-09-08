@@ -14,4 +14,4 @@ The control of MeshBox functions can be done in various ways:
 * Rotary encoders
 * USB Remote control
 * Display's touchscreen
-And of course, if you add any usb keyboard + mouse combo it will work by default.
+<p>And of course, if you add any usb keyboard + mouse combo it will work by default.</p>
