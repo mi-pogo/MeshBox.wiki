@@ -6,3 +6,6 @@ MeshBox is a retro style ghetto blaster with modern capabilities.
 <p>Media refers to audio files, although MeshBox is perfectly capable to play video files, it's primary function is to play audio files.</p>
 <p>The hardware used to build the MeshBox is as the following:</p>
 
+* It is based on the latest Raspberry Pi 4 (2GB RAM edition).
+* Audio is brought to life in very high quality by using amplifier hat HiFiBerry Amp2 and Focal RCX-130 car speakers.
+* Visualisation is done via a Waveshare 5 inch display, HDMI, 800x480 resolution.
