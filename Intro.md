@@ -17,3 +17,4 @@ The control of MeshBox functions can be done in various ways:
 <p>And of course, if you add any usb keyboard + mouse combo it will work by default.</p>
 
 The software engine which was chosen to power the MeshBox is Kodi, via the latest version of LibreElec distro. Kodi was chosen due to its versatility, the variety of (audio) plugins which are available for it thanks to the huge community behind it.
+In order to be able to use the rotary encoders with Kodi under any platform, I have developed a C++ program (service) which reads the GPIO and sends commands to Kodi’s Event Server.
