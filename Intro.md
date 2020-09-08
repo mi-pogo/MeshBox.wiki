@@ -7,7 +7,7 @@ MeshBox is a retro style ghetto blaster with modern capabilities.
 <p>The main hardware features of the MeshBox can be summarized as follows:</p>
 
 * It is based on the latest Raspberry Pi 4 (2GB RAM edition).
-* Audio is brought to life in very high quality by using amplifier hat HiFiBerry Amp2 and Focal RCX-130 car speakers.
+* Audio is brought to life, in very high quality, by using amplifier hat HiFiBerry Amp2 and Focal RCX-130 car speakers.
 * Visualization is done via a Waveshare 5 inch display, HDMI, 800x480 resolution.
 
 The control of MeshBox functions can be done in various ways:
@@ -15,3 +15,5 @@ The control of MeshBox functions can be done in various ways:
 * USB Remote control
 * Display's touchscreen
 <p>And of course, if you add any usb keyboard + mouse combo it will work by default.</p>
+
+The software engine which was chosen to power the MeshBox is Kodi, via the latest version of LibreElec distro.
