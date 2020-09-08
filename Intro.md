@@ -10,6 +10,8 @@ MeshBox is a retro style ghetto blaster with modern capabilities.
 * Audio is brought to life, in very high quality, by using amplifier hat HiFiBerry Amp2 and Focal RCX-130 car speakers.
 * Visualization is done via a Waveshare 5 inch display, HDMI, 800x480 resolution.
 
+All hardware is assembled in a sturdy case made of solid wood (18mm thickness), built in house, which significantly contributes to the overall quality of the sound.
+
 The control of MeshBox functions can be done in various ways:
 * Rotary encoders
 * USB Remote control
