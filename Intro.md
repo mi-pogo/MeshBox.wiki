@@ -4,7 +4,7 @@ MeshBox is a retro style ghetto blaster with modern capabilities.
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/MeshBox.jpg" align="right" width="320" height="200">
 <p>The reason I decided to build it is due to a big passion for music and quality audio, attraction to retro look and heavy addiction to new technologies, therefore I decided to combine all these into this wonderful piece of hardware which I decided to call it MeshBox (at the insistence of my fiancee who, by the way, significantly contributed in building the entire thing)</p>
 <p>Media can be played from three main sources: USB drives, Bluetooth streaming (from any phone / tablet) and Internet Radio streaming services.</p>
-<p>Media refers to audio files, although MeshBox is perfectly capable to play video files, it's primary function is to play audio files.</p>
+<p>Media refers to audio files/streams, although MeshBox is perfectly capable to play video files(or streams), it's primary function is to play audio.</p>
 <p>The main hardware features of the MeshBox can be summarized as follows:</p>
 
 * It is based on the latest Raspberry Pi 4 (2GB RAM edition).
