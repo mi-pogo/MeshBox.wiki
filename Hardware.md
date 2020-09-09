@@ -27,6 +27,6 @@ HiFiBerry AMP2 was choosen for its high quality audio output and high power for 
 
 **Display**
 
-<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/HiFiBerryAmp2.jpg" align="right" width="240" height="180">
+<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/LCDDisplay.jpg" align="right" width="240" height="180">
 
 Waveshare
