@@ -10,6 +10,10 @@ In terms of RAM capacity, the 2GB RAM variant was used for this setup which shou
 
 <br>
 
+
+
+
+
 **HiFiBerry Amp2**
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/HiFiBerryAmp2.jpg" align="right" width="240" height="180">
