@@ -9,6 +9,8 @@ It was chosen because of its (much) better WiFi and Bluetooth reliability over t
 In terms of RAM capacity, the 2GB RAM variant was used for this setup which should be plenty for MeshBox's daily tasks.
 
 <br>
+<br>
+<br>
 <hr>
 
 **HiFiBerry Amp2**
