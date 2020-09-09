@@ -31,3 +31,16 @@ HiFiBerry AMP2 was choosen for its high quality audio output and high power for 
 
 Waveshare 5 inch HDMI display was installed in MeshBox for visualization feedback and its touchscreen capability.
 Its quality is decent but any other display in this price range will do the same thing.
+
+
+
+<br>
+<br>
+<br>
+<hr>
+
+**Speakers**
+
+<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Focal_RCX-130.jpg" align="right" width="240" height="180">
+
+.
