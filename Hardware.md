@@ -2,7 +2,7 @@ The following hardware pieces have been used in order to build the MeshBox.
 
 **Raspberry Pi 4**
 
-<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/RaspberryPi-4.jpg" align="left" width="240" height="140">
+<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/RaspberryPi-4.jpg" align="right" width="240" height="140">
 
 This is the latest iteration from Raspberry Pi Foundation.
 It was chosen because of its (much) better WiFi and Bluetooth reliability over the previous version (e.g. Raspberry Pi 3).
