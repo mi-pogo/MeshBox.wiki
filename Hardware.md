@@ -43,4 +43,4 @@ Its quality is decent but any other display in this price range will do the same
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Focal_RCX-130.jpg" align="right" width="240" height="180">
 
-The brilliance of HiFiBerry AMP2 wouldn't come out without capable speakers. 
+The brilliance of HiFiBerry AMP2 wouldn't come out without capable speakers. Being a long time admirer of Focal innovative designs in home speakers I couldn't resist to try one of their products from the car audio sector.
