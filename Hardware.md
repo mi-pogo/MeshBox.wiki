@@ -6,7 +6,7 @@ The following hardware pieces have been used in order to build the MeshBox.
 
 This is the latest iteration from Raspberry Pi Foundation.
 It was chosen because of its (much) better WiFi and Bluetooth reliability over the previous version (e.g. Raspberry Pi 3).
-In terms of RAM capacity, the 2GB RAM variant was used for this setup which should be plenty for MeshBox's daily tasks.
+In terms of RAM capacity, the 2GB RAM variant was used for this setup which should be plenty for running MeshBox's daily tasks.
 
 <br>
 <br>
