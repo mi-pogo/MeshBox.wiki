@@ -17,7 +17,8 @@ In terms of RAM capacity, the 2GB RAM variant was used for this setup which shou
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/HiFiBerryAmp2.jpg" align="right" width="240" height="180">
 
-HiFiBerry AMP2 was choosen for its high quality audio output and high power for such a small package. Furthermore, being a Class D amplifier -> due to its very high efficiency, it does not produce heat and that is something very important when placing it in an enclosure such as the MeshBox.
+HiFiBerry AMP2 was choosen for its very high quality audio output and high power for such a small package. Furthermore, being a Class D amplifier -> due to its very high efficiency, it does not produce heat and that is something very important when placing it in an enclosure such as the MeshBox.
+It connects to the Raspberry Pi 4 via the 40 pins GPIO slot and it communicates with it via I2S bus.
 
 
 <br>
