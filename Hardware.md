@@ -25,8 +25,8 @@ HiFiBerry AMP2 was choosen for its high quality audio output and high power for 
 <br>
 <hr>
 
-**Display**
+**LCD Display**
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/LCDDisplay.jpg" align="right" width="240" height="180">
 
-Waveshare
+Waveshare 5 inch HDMI display was installed in MeshBox for vizualisation feedback and its touchscreen capability.
