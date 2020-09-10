@@ -32,6 +32,7 @@ It receives power from an 12-18V external power supply and in turn it provides p
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/LCDDisplay.jpg" align="right" width="240" height="180">
 
 Waveshare 5 inch HDMI display was installed in MeshBox for visualization feedback and its touchscreen capability.
+It connects to the Raspberry Pi via HDMI for video signal and via GPIO for touchscreen feedback.
 Its quality is decent but any other display in this price range will do the same thing.
 
 
