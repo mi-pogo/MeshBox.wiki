@@ -56,7 +56,7 @@ Its quality is decent but any other display in this price range will do the same
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Rotary_Encoder_02.jpg" align="right" width="240" height="240">
 
-The control of the menus is done with the help of two rotary encoders from Sparkfun. One is used for Up/Down navigation and Click while the other has a double functionality: depending on a position of a switch (later about that) can be used either as Left/Right navigation and Click, or as Volume Up/Down and Mute.
+The control of the menus is done with the help of two rotary encoders from Sparkfun. The one from the right side (as you stand in front of MeshBox) is used for Up/Down navigation and Click while the other one has a double functionality: depending on a position of a switch (later about that) can be used either as Left/Right navigation and Click, or as Volume Up/Down and Mute.
 Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspberry Pi.
 
 <br>
@@ -68,4 +68,4 @@ Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspber
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Buttons_2.jpg" align="right" width="341" height="180">
 
-These are also used for menu navigation and control. One is momentary type and its navigation function is "Back" and the other one is non-momentary and (although it looks like a power button but it is not) it is used to switch the first rotary encoder between "Left/Right/Click" and "Volume Up/Down/Mute" functionalities. Their pins (Out and GND) are connected to the GPIO pins of Raspberry Pi.
+These are also used for menu navigation and control. The one from the right side is momentary type and its navigation function is "Back" and the one from the left is non-momentary and (although it looks like a power button but it is not) it is used to switch the rotary encoder (from left) between "Left/Right/Click" and "Volume Up/Down/Mute" functionalities. Their pins (Out and GND) are connected to the GPIO pins of Raspberry Pi.
