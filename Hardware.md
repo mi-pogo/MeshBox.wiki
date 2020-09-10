@@ -58,3 +58,15 @@ Its quality is decent but any other display in this price range will do the same
 
 The control of the menus is done with the help of two rotary encoders from Sparkfun. One is used for Up/Down navigation and Click while the other has a double functionality: depending on a position of a switch (later about that) can be used either as Left/Right navigation and Click, or as Volume Up/Down and Mute.
 Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspberry Pi.
+
+<br>
+<br>
+<br>
+<hr>
+
+**Buttons / switches**
+
+<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Rotary_Encoder_02.jpg" align="right" width="240" height="240">
+
+The control of the menus is done with the help of two rotary encoders from Sparkfun. One is used for Up/Down navigation and Click while the other has a double functionality: depending on a position of a switch (later about that) can be used either as Left/Right navigation and Click, or as Volume Up/Down and Mute.
+Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspberry Pi.
