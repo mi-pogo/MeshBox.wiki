@@ -68,4 +68,4 @@ Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspber
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Buttons_2.jpg" align="right" width="341" height="180">
 
-These are also used for menu navigation and control. The one from the right side is momentary type and its navigation function is "Back" and the one from the left is non-momentary and (although it looks like a power button but it is not) it is used to switch the rotary encoder (from left) between "Left/Right/Click" and "Volume Up/Down/Mute" functionalities. Their pins (Out and GND) are connected to the GPIO pins of Raspberry Pi.
+These are also used for menu navigation and control. The one from the right side (as you stand in front of MeshBox) is momentary type and its navigation function is "Back" and the one from the left is non-momentary and (although it looks like a power button but it is not) it is used to switch the rotary encoder (from left) between "Left/Right/Click" and "Volume Up/Down/Mute" functionalities. Their pins (Out and GND) are connected to the GPIO pins of Raspberry Pi.
