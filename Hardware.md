@@ -62,5 +62,4 @@ After many tests / auditions, the combination of these speakers with the AMP2 pr
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Rotary_Encoder_02.jpg" align="right" width="240" height="240">
 
-The brilliance of HiFiBerry AMP2 wouldn't come out without capable speakers. Being a long time admirer of Focal brand, of their innovative designs in home speakers, I couldn't resist to try one of their products from the car audio sector. Therefore, I chosed the Auditor RCX-130, a model with a coaxial design.
-After many tests / auditions, the combination of these speakers with the AMP2 proved to be the perfect choice for MeshBox, as the resulted quality of the sound is excellent.
+The control of the menus is done with the help of two rotary encoders from Sparkfun.
