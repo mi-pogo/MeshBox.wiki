@@ -36,8 +36,6 @@ It connects to the Raspberry Pi via HDMI for video signal and via GPIO for touch
 Power is received via a separate regulator (not from Raspberry, nor HifiBerry).
 Its quality is decent but any other display in this price range will do the same thing.
 
-
-
 <br>
 <br>
 <br>
