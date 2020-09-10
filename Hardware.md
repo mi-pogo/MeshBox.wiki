@@ -21,6 +21,17 @@ HiFiBerry AMP2 was choosen for its very high quality audio output and high power
 It connects to the Raspberry Pi 4 via the 40 pins GPIO slot and it communicates with it via I2S bus.
 It receives power from an 12-18V external power supply and in turn it provides power to the Raspberry Pi 4 via GPIO 5V pins.
 
+<br>
+<br>
+<br>
+<hr>
+
+**Speakers**
+
+<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Focal_RCX-130.jpg" align="right" width="240" height="180">
+
+The brilliance of HiFiBerry AMP2 wouldn't come out without capable speakers. Being a long time admirer of Focal brand, of their innovative designs in home speakers, I couldn't resist to try one of their products from the car audio sector. Therefore, I chosed the Auditor RCX-130, a model with a coaxial design.
+After many tests / auditions, the combination of these speakers with the AMP2 proved to be the perfect choice for MeshBox, as the resulted quality of the sound is excellent.
 
 <br>
 <br>
@@ -35,23 +46,6 @@ Waveshare 5 inch HDMI display was installed in MeshBox for visualization feedbac
 It connects to the Raspberry Pi via HDMI for video signal and via GPIO for touchscreen feedback.
 Power is received via a separate regulator (not from Raspberry, nor HifiBerry).
 Its quality is decent but any other display in this price range will do the same thing.
-
-<br>
-<br>
-<br>
-<hr>
-
-**Speakers**
-
-<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Focal_RCX-130.jpg" align="right" width="240" height="180">
-
-The brilliance of HiFiBerry AMP2 wouldn't come out without capable speakers. Being a long time admirer of Focal brand, of their innovative designs in home speakers, I couldn't resist to try one of their products from the car audio sector. Therefore, I chosed the Auditor RCX-130, a model with a coaxial design.
-After many tests / auditions, the combination of these speakers with the AMP2 proved to be the perfect choice for MeshBox, as the resulted quality of the sound is excellent.
-
-
-
-
-
 
 <br>
 <br>
