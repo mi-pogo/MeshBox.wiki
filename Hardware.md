@@ -19,7 +19,7 @@ In terms of RAM capacity, the 2GB RAM variant was used for this setup which shou
 
 HiFiBerry AMP2 was choosen for its very high quality audio output and high power (2 x 30 Watts) for such a small package. Furthermore, being a Class D amplifier -> due to its very high efficiency, it does not produce heat and that is something very important when placing it in an enclosure such as the MeshBox.
 It connects to the Raspberry Pi 4 via the 40 pins GPIO slot and it communicates with it via I2S bus.
-It receives power from an 12-18V external power supply and in turn it powers the Raspberry Pi 4 via GPIO 5V pins.
+It receives power from an 12-18V external power supply and in turn it provides power to the Raspberry Pi 4 via GPIO 5V pins.
 
 
 <br>
