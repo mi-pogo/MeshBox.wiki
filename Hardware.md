@@ -76,6 +76,6 @@ These illuminated buttons are also used for menu navigation and control. The one
 
 **Power supply**
 
-<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Seasonic_2.jpg" align="right" width="240" height="180">
+<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/MeanWell.jpg" align="right" width="235" height="180">
 
-These illuminated buttons are also used for menu navigation and control. The one from the right side (as you stand in front of MeshBox) is momentary type and its navigation function is "Back" and the one from the left is non-momentary and (although it looks like a power button but it is not) it is used to switch the rotary encoder (from left) between "Left/Right/Click" and "Volume Up/Down/Mute" functionalities. Their pins (Out and GND) are connected to the GPIO pins of Raspberry Pi.
+The power source of the whole thing is a Seasonic SSA-0601HE external adapter with 12V and 5A, providing a total of 60 Watts to the entire system.
