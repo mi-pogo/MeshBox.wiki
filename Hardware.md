@@ -61,7 +61,6 @@ Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspber
 
 <br>
 <br>
-<br>
 <hr>
 
 **Pushbuttons / switches**
