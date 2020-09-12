@@ -58,9 +58,6 @@ Its quality is decent but any other display in this price range will do the same
 
 The control of the menus is done with the help of two rotary encoders from Sparkfun. The one from the right side (as you stand in front of MeshBox) is used for Up/Down navigation and Click while the other one has a double functionality: depending on a position of a switch (later about that) can be used either as Left/Right navigation and Click, or as Volume Up/Down and Mute.
 Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspberry Pi.
-<p>
-Obviously, the rotary encoders needs knobs in order to be operated. I chosed metallic knobs because they feel sturdier and have better look than plastic ones.
-</p>
 
 <br>
 <br>
