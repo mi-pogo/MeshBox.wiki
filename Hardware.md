@@ -10,7 +10,6 @@ In terms of RAM capacity, the 2GB RAM variant was used for this setup which shou
 
 <br>
 <br>
-<br>
 <hr>
 
 **Amplifier**
@@ -21,7 +20,6 @@ HiFiBerry AMP2 was choosen for its very high quality audio output and high power
 It connects to the Raspberry Pi 4 via the 40 pins GPIO slot and it communicates with it via I2S bus.
 It receives power from an 12-18V external power supply and in turn it provides power to the Raspberry Pi 4 via GPIO 5V pins.
 
-<br>
 <br>
 <br>
 <hr>
@@ -36,7 +34,6 @@ For connecting to HiFiBerry speaker outputs 1,5 mm2 OFC quality cable from DAP a
 
 <br>
 <br>
-<br>
 <hr>
 
 **LCD Display**
@@ -48,7 +45,6 @@ It connects to the Raspberry Pi via HDMI for video signal and via GPIO for touch
 Power is received via a separate regulator (not from Raspberry, nor HifiBerry).
 Its quality is decent but any other display in this price range will do the same thing.
 
-<br>
 <br>
 <br>
 <hr>
