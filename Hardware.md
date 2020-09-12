@@ -78,4 +78,4 @@ These illuminated buttons are also used for menu navigation and control. The one
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/MeanWell.jpg" align="right" width="235" height="180">
 
-The power source of the whole thing is a Seasonic SSA-0601HE external adapter with 12V and 5A, providing a total of 60 Watts to the entire system.
+The power source of the whole thing is a MeanWell GST90A19-P1M external adapter with 19V and 4.7A, providing a total of 90 Watts to the entire system. Since the HiFiBerry may eat up to 60W, RaspberryPi around 10W, display arround 2W this would total 72 watts -> this is well below the maximum 90W offered by the power supply, so we've some room left which is good.
