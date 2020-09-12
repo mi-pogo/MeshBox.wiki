@@ -33,7 +33,6 @@ After many tests / auditions, the combination of these speakers with the AMP2 pr
 For connecting to HiFiBerry speaker outputs 1,5 mm2 OFC quality cable from DAP audio was used.
 
 <br>
-<br>
 <hr>
 
 **LCD Display**
@@ -57,7 +56,6 @@ The control of the menus is done with the help of two rotary encoders from Spark
 Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspberry Pi.
 
 <br>
-<br>
 <hr>
 
 **Pushbuttons / switches**
@@ -66,7 +64,6 @@ Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspber
 
 These illuminated buttons are also used for menu navigation and control. The one from the right side (as you stand in front of MeshBox) is momentary type and its navigation function is "Back" and the one from the left is non-momentary and (although it looks like a power button but it is not) it is used to switch the rotary encoder (from left) between "Left/Right/Click" and "Volume Up/Down/Mute" functionalities. Their pins (Out and GND) are connected to the GPIO pins of Raspberry Pi.
 
-<br>
 <br>
 <hr>
 
