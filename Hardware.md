@@ -52,7 +52,7 @@ Its quality is decent but any other display in this price range will do the same
 <br>
 <hr>
 
-**Rotary encoders**
+**Rotary encoders and knobs**
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Rotary_Encoder_Knobs.jpg" align="right" width="406" height="240">
 
