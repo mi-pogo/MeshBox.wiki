@@ -95,6 +95,7 @@ It provides 5V and up to 4A output current, therefore is plenty enough.
 
 <br>
 <br>
+<br>
 
 And this is the pin assignment of MeshBox.
 
