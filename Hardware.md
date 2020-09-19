@@ -98,4 +98,5 @@ This is the electrical drawing of MeshBox.
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/GPIO_PIN.jpg" width="320" height="397">
 
+
 And this is the pin assignment of MeshBox.
