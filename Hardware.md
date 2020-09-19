@@ -83,3 +83,14 @@ The power source of the whole thing is a MeanWell GST90A19-P1M external adapter 
 
 This is feeding from the external power supply and is necessary to provide separate power to display and leds of illuminated buttons in order not to interfere with HifiBerry and RaspberryPi power path.
 It provides 5V and up to 4A output current, therefore is plenty enough.
+
+<br>
+<br>
+<hr>
+
+**Electrical schematic**
+
+<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/MeshBox_Electrical.pdf" align="right">
+
+This is feeding from the external power supply and is necessary to provide separate power to display and leds of illuminated buttons in order not to interfere with HifiBerry and RaspberryPi power path.
+It provides 5V and up to 4A output current, therefore is plenty enough.
