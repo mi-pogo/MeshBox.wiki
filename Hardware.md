@@ -92,10 +92,10 @@ It provides 5V and up to 4A output current, therefore is plenty enough.
 
 **Electrical schematic**
 
-<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/MeshBox_Electrical.jpg" align="right">
+<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/MeshBox_Electrical.jpg" align="left">
 
 This is the electrical drawing of MeshBox.
 
-<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/GPIO_PIN.jpg" align="right">
+<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/GPIO_PIN.jpg" align="left" width="565" height="701">
 
 And this is the pin assignment of MeshBox.
