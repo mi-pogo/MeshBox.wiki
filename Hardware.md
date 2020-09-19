@@ -86,11 +86,12 @@ It provides 5V and up to 4A output current, therefore is plenty enough.
 
 <br>
 <br>
+<br>
+<br>
 <hr>
 
 **Electrical schematic**
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/MeshBox_Electrical.jpg" align="right">
 
-This is feeding from the external power supply and is necessary to provide separate power to display and leds of illuminated buttons in order not to interfere with HifiBerry and RaspberryPi power path.
-It provides 5V and up to 4A output current, therefore is plenty enough.
+This is the electrical drawing of MeshBox.
