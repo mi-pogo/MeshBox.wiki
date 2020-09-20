@@ -99,11 +99,11 @@ It provides 5V and up to 4A output current, therefore is plenty enough since the
 <br>
 
 And this is the GPIO Table with pin assignment of all components of MeshBox which connects to Raspberry GPIO pins.
-According to the electrical drawing legend
-RE1 stands for Rotary Encoder 1
-RE2 stands for Rotary Encoder 2
-PB1 stands for Push Button 1
-PB2 stands for Push Button 2
-
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/GPIO_PIN.jpg" width="320" height="397">
+
+According to the electrical drawing legend
+<p>RE1 stands for Rotary Encoder 1</p>
+<p>RE2 stands for Rotary Encoder 2</p>
+<p>PB1 stands for Push Button 1</p>
+<p>PB2 stands for Push Button 2</p>
