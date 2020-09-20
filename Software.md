@@ -1,6 +1,6 @@
 The following software have been included into the MeshBox.
 
-**Operating system / Player**
+**Operating system + Player**
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/LibreElec_Kodi.png" align="right" width="360" height="180">
 
