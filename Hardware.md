@@ -107,3 +107,5 @@ According to the electrical drawing legend:
 <p><b>RE2</b> stands for Rotary Encoder 2.  It is used for "Up/Down/Click" navigation functions.</p>
 <p><b>PB1</b> stands for Push Button 1.  It switches RE1 between "Volume Up/Down/Mute" or "Left/Right/Click" navigation functions.</p>
 <p><b>PB2</b> stands for Push Button 2.  It is used for "Back" navigation function</p>
+
+This navigation functionality was achieved through the implementation of a dedicated software service called MeshButtons. More details about it can be found here.
