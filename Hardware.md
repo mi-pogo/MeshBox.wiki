@@ -103,7 +103,7 @@ And this is the GPIO Table with pin assignment of all components of MeshBox whic
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/GPIO_PIN.jpg" width="320" height="397">
 
 According to the electrical drawing legend:
-<p>RE1 stands for Rotary Encoder 1. It is used for "Volume Up/Down/Mute" or "Left/Right/Click" navigation functions depending on the Push Button 1 position.</p>
-<p>RE2 stands for Rotary Encoder 2. It is used for "Up/Down/Click" navigation functions.</p>
-<p>PB1 stands for Push Button 1. It switches RE1 between "Volume Up/Down/Mute" or "Left/Right/Click" navigation functions.</p>
-<p>PB2 stands for Push Button 2. It is used for "Back" navigation function</p>
+<p>RE1 stands for Rotary Encoder 1.  It is used for "Volume Up/Down/Mute" or "Left/Right/Click" navigation functions depending on the Push Button 1 position.</p>
+<p>RE2 stands for Rotary Encoder 2.  It is used for "Up/Down/Click" navigation functions.</p>
+<p>PB1 stands for Push Button 1.  It switches RE1 between "Volume Up/Down/Mute" or "Left/Right/Click" navigation functions.</p>
+<p>PB2 stands for Push Button 2.  It is used for "Back" navigation function</p>
