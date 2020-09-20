@@ -2,7 +2,7 @@ The following software have been included into the MeshBox.
 
 **Kodi / LibreElec**
 
-<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/LibreElec_Kodi.jpg" align="right" width="400" height="200">
+<img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/LibreElec_Kodi.png" align="right" width="400" height="200">
 
 Kodi was chosen due to its versatility, the variety of (audio) plugins which are available for it thanks to the huge community behind it. It also extends the controlling possibilities for MeshBox by providing access via web interface and the official mobile app Kodi Remote (a.k.a. KORE).
 
