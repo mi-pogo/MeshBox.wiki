@@ -2,7 +2,7 @@ Welcome to the MeshBox wiki!
 
 MeshBox is a retro style ghetto blaster with modern capabilities.
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/MeshBox.jpg" align="right" width="320" height="200">
-<p>The reason I decided to build it is due to a big passion for music and high fidelity audio, attraction to retro look and heavy addiction to new technologies, therefore I decided to combine all these into this wonderful piece of hardware which I decided to call it MeshBox (at the insistence of my fiancee who, by the way, significantly contributed in building the entire thing)</p>
+<p>The reason I decided to build it is due to a big passion for music and high fidelity audio, attraction to retro look and heavy addiction to new technologies, therefore I decided to combine all these into this wonderful piece of hardware which I decided to call it MeshBox (at the insistence of my fiancee who, by the way, significantly contributed in building the entire thing).</p>
 <p>Media can be played from three main sources: USB drives, Bluetooth streaming (from any phone / tablet) and Internet streaming services like Tidal, Spotify and radio casts.</p>
 <p>Media refers to audio files and streams, although MeshBox is perfectly capable to play video files (or streams), it's primary function is to play audio.</p>
 <p>The main hardware features of the MeshBox can be summarized as follows:</p>
