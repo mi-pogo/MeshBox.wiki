@@ -7,6 +7,7 @@ The following software have been included into the MeshBox.
 As player, Kodi was chosen due to its versatility, the variety of (audio) plugins which are available for it thanks to the huge community behind it and for its friendly user interface. It also extends the controlling possibilities for MeshBox by providing access via web interface and the official mobile app Kodi Remote (a.k.a. KORE).
 
 As operating system, among all Kodi distributions, I chosed LibreElec because, based on its design philosophy: Just Enough OS for Kodi, it has a very low overhead => it runs well even on underpowered hardware.
+
 It is also a very stable platform and it has very short boot times.
 
 <br>
