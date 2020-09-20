@@ -22,4 +22,4 @@ The software engine which was chosen to power the MeshBox is Kodi, via the lates
 
 In order to be able to use the rotary encoders and push buttons with Kodi under any Linux platform, I have developed a C++ program (service) which reads the GPIO and sends commands to Kodi’s Event Server. More details about it can be found here.
 
-<p>Control via display's touchscreen is currently not available because there is no driver support from the manufacturer for LibreElec, only for Raspbian. I will try, in the future, to port the driver from Raspbian to LibreElec. </p>
+<p>Control via display's touchscreen is currently not available because there is no driver support from the manufacturer for LibreElec, only for Raspbian. In order to make this functionality available for the MeshBox, I will try, in the future, to port the driver from Raspbian to LibreElec.</p>
