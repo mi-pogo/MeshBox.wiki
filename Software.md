@@ -38,7 +38,7 @@ mount -o remount,rw /storage
 
 **Setting up integrated Bluetooth as A2DP Sink.**
 
-First, please follow the steps from LibreElec site:
+First, please follow the steps from LibreElec site, only from sections **PulseAudio** and **Bluetooth Audio Receiving**:
 <br>
 https://wiki.libreelec.tv/pulseaudio
 <br>
@@ -88,3 +88,13 @@ and add the following lines:
 **nohup /storage/.config/mesh.sh &**
 <br>
 then save with CTRL+O followed by Enter.
+<br>
+Finally, edit config.txt file and add initialization settings for GPIO pins:
+<br>
+**nano /flash/config.txt**
+<br>
+and add the following line:
+<br>
+**gpio=17,23,5,6,12,13,16,26=ip,pu**
+<br>
+This will set the respective GPIO as inputs.
