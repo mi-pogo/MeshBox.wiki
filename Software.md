@@ -15,3 +15,11 @@ As operating system, among all Kodi distributions, I chosed LibreElec because, b
 
 In order to be able to use the rotary encoders and push buttons with Kodi under any Linux platform, I have developed a C++ program (service) named "MeshButtons" which reads the GPIO and sends commands to Kodi’s Event Server. More details about it can be found here.
 
+<br>
+<hr>
+
+**Installation steps**
+
+First thing first, LibreElec must be installed onto the Raspberry Pi. To get it done, follow the steps from LibreElec official site:
+https://libreelec.wiki/libreelec_usb-sd_creator
+From there download the usb-sd_creator dpeending on the platform you are using (Linux, Windows, Mac), run it, then choose RaspberryPi4 in the first step to select the version of Librelec SD image.
