@@ -27,3 +27,21 @@ From there, download the usb-sd_creator executable depending on the platform you
 Once it is finished and you boot up the Raspberry with LibreElec there are several steps and settings that must be done in order to get MeshBox up and running.
 
 First setting, you must enable SSH server in LibreElec. To do that go to:  SYSTEM -> LIBREELEC -> SERVICES -> Enable SSH and put it to Enable.
+Then, use any SSH client, like Putty, to connect to the system.
+
+To do that, login via SSH to LibreElec system and input the default credentials (user: root, passw: libreelec).
+If you want to change some system settings in LibreElec, first thing is is to mount /flash and /storage directories as Read/Write.
+mount -o remount,rw /flash
+mount -o remount,rw /storage
+
+Setting up integrated Bluetooth as A2DP Sink.
+Please do the follow the steps from LibreElec site:
+https://wiki.libreelec.tv/pulseaudio
+Then, in order to make the changes from the above link to be persistent, we must edit or create autostart.sh and add the following:
+nano /storage/.config/autostart.sh
+and add the following lines
+#!/bin/bash
+pactl load-module module-udev-detect
+pactl set-default-sink alsa_output.0.stereo-fallback
+pactl set-default-source alsa_output.0.stereo-fallback.monitor
+then save with CTRL+O followed by Enter.
