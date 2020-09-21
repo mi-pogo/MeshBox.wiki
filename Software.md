@@ -57,3 +57,9 @@ and add the following lines:
 **pactl set-default-source alsa_output.0.stereo-fallback.monitor**
 <br>
 then save with CTRL+O followed by Enter.
+
+
+Setup and installation of MeshButtons
+
+In order to make rotary encoders and push buttons to work in LibreElec, the following steps must be followed.
+
