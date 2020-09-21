@@ -71,7 +71,7 @@ Next, we must edit or create autostart.sh:
 <br>
 and add the following lines:
 <br>
-#!/bin/bash
+**#!/bin/bash**
 <br>
 **/storage/.config/Mesh_Buttons**
 <br>
