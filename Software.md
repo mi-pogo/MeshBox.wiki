@@ -65,9 +65,9 @@ In order to make rotary encoders and push buttons to work in LibreElec, the foll
 <br>
 ex:  **cp /var/media/yourstick/Mesh_Buttons /storage/.config/**
 <br>
-Next, we must edit or create autostart.sh:
+Next, we must edit or create mesh.sh:
 <br>
-**nano /storage/.config/autostart.sh**
+**nano /storage/.config/mesh.sh**
 <br>
 and add the following lines:
 <br>
