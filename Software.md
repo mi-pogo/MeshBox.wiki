@@ -36,15 +36,15 @@ mount -o remount,rw /storage
 
 Setting up integrated Bluetooth as A2DP Sink.
 <br>
-Please do the follow the steps from LibreElec site:
+First, please follow the steps from LibreElec site:
 <br>
 https://wiki.libreelec.tv/pulseaudio
 <br>
-Then, in order to make the changes from the above link to be persistent, we must edit or create autostart.sh and add the following:
+then, in order to make the changes from the above link to be persistent, we must edit or create autostart.sh:
 <br>
 nano /storage/.config/autostart.sh
 <br>
-and add the following lines
+and add the following lines:
 <br>
 #!/bin/bash
 pactl load-module module-udev-detect
