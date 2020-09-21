@@ -59,7 +59,11 @@ and add the following lines:
 then save with CTRL+O followed by Enter.
 
 
-Setup and installation of MeshButtons
+**Setup and installation of MeshButtons**
 
 In order to make rotary encoders and push buttons to work in LibreElec, the following steps must be followed.
+
+copy the compiled binary of Mesh_Buttons program from an external drive to /storage/.config/
+ex:  **cp /var/media/yourstick/Mesh_Buttons /storage/.config/**
+
 
