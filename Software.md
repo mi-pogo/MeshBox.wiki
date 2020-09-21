@@ -11,7 +11,7 @@ As operating system, among all Kodi distributions, I chosed LibreElec because, b
 <br>
 <hr>
 
-**MeshButtons**
+**Rotary encoders and push buttons software**
 
-In order to be able to use the rotary encoders and push buttons with Kodi under any Linux platform, I have developed a C++ program (service) which reads the GPIO and sends commands to Kodi’s Event Server. More details about it can be found here.
+In order to be able to use the rotary encoders and push buttons with Kodi under any Linux platform, I have developed a C++ program (service) named "MeshButtons" which reads the GPIO and sends commands to Kodi’s Event Server. More details about it can be found here.
 
