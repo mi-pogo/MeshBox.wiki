@@ -73,5 +73,6 @@ and add the following lines:
 <br>
 #!/bin/bash
 <br>
-/storage/.config/Mesh_Buttons
+**/storage/.config/Mesh_Buttons**
+<br>
 then save with CTRL+O followed by Enter.
