@@ -31,7 +31,9 @@ Then, use any SSH client, like Putty, to connect to the system.
 
 To do that, login via SSH to LibreElec system and input the default credentials (user: root, passw: libreelec).
 If you want to change some system settings in LibreElec, first thing is is to mount /flash and /storage directories as Read/Write.
+<br>
 mount -o remount,rw /flash
+<br>
 mount -o remount,rw /storage
 
 **Setting up integrated Bluetooth as A2DP Sink.**
