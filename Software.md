@@ -35,13 +35,19 @@ mount -o remount,rw /flash
 mount -o remount,rw /storage
 
 Setting up integrated Bluetooth as A2DP Sink.
+<br>
 Please do the follow the steps from LibreElec site:
+<br>
 https://wiki.libreelec.tv/pulseaudio
+<br>
 Then, in order to make the changes from the above link to be persistent, we must edit or create autostart.sh and add the following:
+<br>
 nano /storage/.config/autostart.sh
 and add the following lines
+<br>
 #!/bin/bash
 pactl load-module module-udev-detect
 pactl set-default-sink alsa_output.0.stereo-fallback
 pactl set-default-source alsa_output.0.stereo-fallback.monitor
+<br>
 then save with CTRL+O followed by Enter.
