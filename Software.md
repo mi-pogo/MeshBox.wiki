@@ -44,8 +44,8 @@ then, in order to make the changes from the above link to be persistent, we must
 <br>
 nano /storage/.config/autostart.sh
 <br>
-and add the following lines:
 <br>
+and add the following lines:
 <br>
 #!/bin/bash
 <br>
