@@ -37,6 +37,7 @@ mount -o remount,rw /flash
 mount -o remount,rw /storage
 
 **Setting up the display.**
+
 <br>
 To do that, edit the config.txt file
 <br>
