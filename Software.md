@@ -47,6 +47,7 @@ nano /storage/.config/autostart.sh
 and add the following lines:
 <br>
 #!/bin/bash
+<br>
 pactl load-module module-udev-detect
 <br>
 pactl set-default-sink alsa_output.0.stereo-fallback
