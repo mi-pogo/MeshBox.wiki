@@ -38,7 +38,7 @@ mount -o remount,rw /storage
 
 **Setting up the display.**
 
-<br>
+
 To do that, edit the config.txt file
 <br>
 **nano /flash/config.txt**
