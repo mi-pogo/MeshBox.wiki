@@ -23,7 +23,7 @@ In order to be able to use the rotary encoders and push buttons with Kodi under 
 First thing first, LibreElec must be installed onto the Raspberry Pi. To get it done, follow the steps from LibreElec official site:
 https://libreelec.wiki/libreelec_usb-sd_creator
 <br>
-From there, download the usb-sd_creator executable depending on the platform you are using (Linux, Windows, Mac) and run it. Then choose Raspberry Pi4 in the first step to select the version of LibreElec SD image and then follow the steps indicated by the program.
+From there, download the **usb-sd_creator** executable depending on the platform you are using (Linux, Windows, Mac) and run it. Then choose Raspberry Pi4 in the first step to select the version of LibreElec SD image and then follow the steps indicated by the program.
 Once it is finished and you boot up the Raspberry with LibreElec there are several steps and settings that must be done in order to get MeshBox up and running.
 
 First setting, you must enable SSH server in LibreElec. To do that go to:  SYSTEM -> LIBREELEC -> SERVICES -> Enable SSH and put it to Enable.
@@ -39,7 +39,7 @@ mount -o remount,rw /storage
 **Setting up the display.**
 
 
-To do that, edit the config.txt file
+To do that, edit the **config.txt** file
 <br>
 **nano /flash/config.txt**
 <br>
@@ -84,7 +84,7 @@ In order to make rotary encoders and push buttons to work in LibreElec, the foll
 <br>
 Copy the compiled binary of **MeshButtons** program from an external drive to **/storage/.config/**
 <br>
-ex:  **cp /var/media/yourstick/Mesh_Buttons /storage/.config/**
+ex:  **cp /var/media/yourstick/Mesh_Buttons  /storage/.config/**
 <br>
 Next, we must edit or create a shell script, called **mesh.sh**, which is needed in order to be able to call Mesh_Buttons from autostart.sh:
 <br>
