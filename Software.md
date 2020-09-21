@@ -54,5 +54,4 @@ and add the following lines:
 <br>
 **pactl set-default-source alsa_output.0.stereo-fallback.monitor**
 <br>
-<br>
 then save with CTRL+O followed by Enter.
