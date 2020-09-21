@@ -34,7 +34,7 @@ If you want to change some system settings in LibreElec, first thing is is to mo
 mount -o remount,rw /flash
 mount -o remount,rw /storage
 
-Setting up integrated Bluetooth as A2DP Sink.
+**Setting up integrated Bluetooth as A2DP Sink.**
 <br>
 First, please follow the steps from LibreElec site:
 <br>
