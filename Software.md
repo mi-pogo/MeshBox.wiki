@@ -36,7 +36,6 @@ mount -o remount,rw /storage
 
 **Setting up integrated Bluetooth as A2DP Sink.**
 
-<br>
 First, please follow the steps from LibreElec site:
 <br>
 https://wiki.libreelec.tv/pulseaudio
