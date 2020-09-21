@@ -67,7 +67,7 @@ Copy the compiled binary of **MeshButtons** program from an external drive to **
 <br>
 ex:  **cp /var/media/yourstick/Mesh_Buttons /storage/.config/**
 <br>
-Next, we must edit or create mesh.sh:
+Next, we must edit or create a sherll script, called mesh.sh, which is needed in order to be able to call Mesh_Buttons form autostart.sh:
 <br>
 **nano /storage/.config/mesh.sh**
 <br>
