@@ -64,6 +64,7 @@ then save with CTRL+O followed by Enter.
 In order to make rotary encoders and push buttons to work in LibreElec, the following steps must be followed.
 
 copy the compiled binary of Mesh_Buttons program from an external drive to /storage/.config/
+<br>
 ex:  **cp /var/media/yourstick/Mesh_Buttons /storage/.config/**
 
 
