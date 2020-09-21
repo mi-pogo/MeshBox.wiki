@@ -43,11 +43,14 @@ https://wiki.libreelec.tv/pulseaudio
 Then, in order to make the changes from the above link to be persistent, we must edit or create autostart.sh and add the following:
 <br>
 nano /storage/.config/autostart.sh
+<br>
 and add the following lines
 <br>
 #!/bin/bash
 pactl load-module module-udev-detect
+<br>
 pactl set-default-sink alsa_output.0.stereo-fallback
+<br>
 pactl set-default-source alsa_output.0.stereo-fallback.monitor
 <br>
 then save with CTRL+O followed by Enter.
