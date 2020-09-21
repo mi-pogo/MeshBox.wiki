@@ -36,6 +36,24 @@ mount -o remount,rw /flash
 <br>
 mount -o remount,rw /storage
 
+**Setting up the display.**
+<br>
+To do that, edit the config.txt file
+<br>
+**nano /flash/config.txt**
+<br>
+and add the following lines:
+<br>
+**hdmi_group=2**
+<br>
+**hdmi_mode=87**
+<br>
+**hdmi_cvt 800 480 60 6 0 0 0**
+<br>
+**hdmi_drive=1**
+<br>
+then save with CTRL+O followed by Enter.
+
 **Setting up integrated Bluetooth as A2DP Sink.**
 
 First, please follow the steps from LibreElec site, only from sections **PulseAudio** and **Bluetooth Audio Receiving**:
@@ -96,5 +114,7 @@ Finally, edit **config.txt** file and add initialization settings for GPIO pins:
 and add the following line:
 <br>
 **gpio=17,23,5,6,12,13,16,26=ip,pu**
+<br>
+then save with CTRL+O followed by Enter.
 <br>
 This will set the respective GPIO as inputs.
