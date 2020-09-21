@@ -25,3 +25,5 @@ https://libreelec.wiki/libreelec_usb-sd_creator
 <br>
 From there, download the usb-sd_creator executable depending on the platform you are using (Linux, Windows, Mac) and run it. Then choose Raspberry Pi4 in the first step to select the version of LibreElec SD image and then follow the steps indicated by the program.
 Once it is finished and you boot up the Raspberry with LibreElec there are several steps and settings that must be done in order to get MeshBox up and running.
+
+First setting, you must enable SSH server in LibreElec. To do that go to:  SYSTEM -> LIBREELEC -> SERVICES -> Enable SSH and put it to Enable.
