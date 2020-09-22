@@ -72,9 +72,11 @@ and add the following lines:
 **pactl load-module module-udev-detect**
 <br>
 **pactl set-default-sink <alsa_output.0.stereo-fallback>**
+
 (replace the parameter between <> with the result given by "pactl list short sinks")
 <br>
 **pactl set-default-source <alsa_output.0.stereo-fallback.monitor>**
+
 (replace the parameter between <> with the result given by "pactl list short sources")
 <br>
 then save with CTRL+O followed by Enter.
