@@ -108,7 +108,8 @@ and add the following lines:
 **nohup /storage/.config/mesh.sh &**
 <br>
 then save with CTRL+O followed by Enter.
-<br>
+
+
 Finally, edit **config.txt** file and add initialization settings for GPIO pins:
 <br>
 **nano /flash/config.txt**
