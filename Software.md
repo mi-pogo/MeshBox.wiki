@@ -57,7 +57,7 @@ then save with CTRL+O followed by Enter.
 
 **Setting up integrated Bluetooth as A2DP Sink.**
 
-First, please follow the steps from LibreElec site, only from sections **PulseAudio** and **Bluetooth Audio Receiving**:
+First, please follow the steps from LibreElec site, only from section **Bluetooth Audio Receiving**:
 <br>
 https://wiki.libreelec.tv/pulseaudio
 <br>
