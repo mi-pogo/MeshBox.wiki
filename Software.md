@@ -98,7 +98,7 @@ and add the following lines:
 <br>
 then save with CTRL+O followed by Enter.
 
-<br>
+
 In order to make it to run at startup, do the following:
 <br>
 **nano /storage/.config/autostart.sh**
