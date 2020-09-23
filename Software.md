@@ -81,6 +81,8 @@ and add the following lines:
 <br>
 then save with CTRL+O followed by Enter.
 
+After, pair your phone/tablet with the MeshBox from LibreElec Bluetooth section. For that go to SYSTEM->LibreELEC->Bluetooth and from the opened list choose your phone / tablet (it must have bluetooth activated and in discovery mode) then make the pair.
+
 
 **Setup and installation of MeshButtons**
 
