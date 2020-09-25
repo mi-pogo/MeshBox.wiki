@@ -95,10 +95,9 @@ It provides 5V and up to 4A output current, therefore is plenty enough since the
 
 <br>
 <br>
-<br>
 <hr>
 
-<p>And this is the GPIO Table with pin assignment of all components of MeshBox which connects to Raspberry GPIO pins.</p>
+And this is the GPIO Table with pin assignment of all components of MeshBox which connects to Raspberry GPIO pins.
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/GPIO_PIN.jpg" width="320" height="397">
 
