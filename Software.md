@@ -20,17 +20,17 @@ In order to be able to use the rotary encoders and push buttons with Kodi under 
 
 **Installation steps**
 
-First thing first, LibreElec must be installed onto the Raspberry Pi. To get it done, follow the steps from LibreElec official site:
+First thing first, LibreElec must be installed onto the Raspberry Pi. To get it done, the steps from LibreElec official site must be followed:
 https://libreelec.wiki/libreelec_usb-sd_creator
 <br>
-From there, download the **usb-sd_creator** executable depending on the platform you are using (Linux, Windows, Mac) and run it. Then choose Raspberry Pi4 in the first step to select the version of LibreElec SD image and then follow the steps indicated by the program.
-Once it is finished and you boot up the Raspberry with LibreElec there are several steps and settings that must be done in order to get MeshBox up and running.
+From there, **usb-sd_creator** executable must be downloaded and ran. Version depends on the platform you are using (Linux, Windows, Mac). Then Raspberry Pi4 must be chosen in the first step to select the version of LibreElec SD image and then follow the steps indicated by the program.
+Once it is finished and the Raspberry boot up with LibreElec there are several steps and settings that must be done in order to get MeshBox up and running.
 
-First setting, you must enable SSH server in LibreElec. To do that go to:  SYSTEM -> LIBREELEC -> SERVICES -> Enable SSH and put it to Enable.
-Then, use any SSH client, like Putty, to connect to the system.
+First setting, SSH server must enabled in LibreElec. To do that go to:  SYSTEM -> LIBREELEC -> SERVICES -> Enable SSH and put it to Enable.
+Then, to connect to the system any SSH client, like Putty, can be used.
 
 To do that, login via SSH to LibreElec system and input the default credentials (user: root, passw: libreelec).
-If you want to change some system settings in LibreElec, first thing is is to mount /flash and /storage directories as Read/Write.
+In order to be able to change some system settings in LibreElec, first thing is is to mount /flash and /storage directories as Read/Write.
 <br>
 mount -o remount,rw /flash
 <br>
@@ -57,15 +57,15 @@ then save with CTRL+O followed by Enter.
 
 **Setting up integrated Bluetooth as A2DP Sink.**
 
-First, please follow the steps from LibreElec site, only from section **Bluetooth Audio Receiving**:
+The following the steps from LibreElec site, only from section **Bluetooth Audio Receiving**, must be performed:
 <br>
 https://wiki.libreelec.tv/pulseaudio
 <br>
-then, in order to make the changes from the above link to be persistent, we must edit or create **autostart.sh**:
+then, in order to make the changes from the above link to be persistent, **autostart.sh** must be edited or created with the following command :
 <br>
 **nano /storage/.config/autostart.sh**
 <br>
-and add the following lines:
+then add the following lines:
 <br>
 **#!/bin/bash**
 <br>
@@ -81,18 +81,18 @@ and add the following lines:
 <br>
 then save with CTRL+O followed by Enter.
 
-After, pair your phone/tablet with the MeshBox from LibreElec Bluetooth section. For that go to SYSTEM->LibreELEC->Bluetooth and from the opened list choose your phone / tablet (it must have bluetooth activated and in discovery mode) then make the pair.
+After all is finished, pair phone/tablet with the MeshBox from LibreElec Bluetooth section. For that go to SYSTEM->LibreELEC->Bluetooth and from the opened list choose the name of your phone / tablet (it must have bluetooth activated and in discovery mode) then make the pair.
 
 
 **Setup and installation of MeshButtons**
 
-In order to make rotary encoders and push buttons to work in LibreElec, the following steps must be followed:
+In order to make rotary encoders and push buttons to work in LibreElec, the following steps must be performed:
 <br>
 Copy the compiled binary of **MeshButtons** program from an external drive to **/storage/.config/**
 <br>
 ex:  **cp /var/media/yourstick/Mesh_Buttons  /storage/.config/**
 <br>
-Next, we must edit or create a shell script, called **mesh.sh**, which is needed in order to be able to call Mesh_Buttons from autostart.sh:
+Next, a shell script called **mesh.sh** must be edit or created, which is needed in order to be able to call Mesh_Buttons from autostart.sh:
 <br>
 **nano /storage/.config/mesh.sh**
 <br>
@@ -105,7 +105,7 @@ and add the following lines:
 then save with CTRL+O followed by Enter.
 
 
-In order to make it to run at startup, do the following:
+In order to make it to run at startup, the following steps must be made:
 <br>
 **nano /storage/.config/autostart.sh**
 <br>
@@ -126,4 +126,4 @@ and add the following line:
 <br>
 then save with CTRL+O followed by Enter.
 <br>
-This will set the respective GPIOs as inputs with pull-up resistors activated which is mandatory for MeshButtons program.
+This will set the respective GPIOs as inputs with pull-up resistors activated which is mandatory for the MeshButtons program.
