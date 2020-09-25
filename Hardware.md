@@ -90,7 +90,6 @@ It provides 5V and up to 4A output current, therefore is plenty enough since the
 <hr>
 
 <p align="center"><b>Electrical schematic of MeshBox</b></p>
-
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/MeshBox_Electrical.png" align="left">
 
 
