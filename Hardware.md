@@ -51,7 +51,7 @@ Its quality is decent but any other display in this price range will do the same
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Rotary_Encoder_Knobs.jpg" align="right" width="341" height="180">
 
-The control of the menus is done with the help of two rotary encoders from Sparkfun. The one from the right side (as you stand in front of MeshBox) is used for Up/Down navigation and Click while the other one has a double functionality: depending on a position of a switch (later about that) can be used either as Left/Right navigation and Click, or as Volume Up/Down and Mute.
+The control of the menus is done with the help of two rotary encoders from Sparkfun. The one from the right side (RE2 in electrical drawing) is used for Up/Down navigation and Click while the other one (RE1 in electrical drawing) has a double functionality: depending on a position of PB1 switch (see drawing) can be used either as Left/Right navigation and Click, or as Volume Up/Down and Mute.
 Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspberry Pi. We will see more details later about that in GPIO_Table.
 
 <hr>
@@ -60,7 +60,7 @@ Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspber
 
 <img src="https://github.com/mi-pogo/MeshBox/blob/master/IMG/Buttons_2.jpg" align="right" width="341" height="180">
 
-These illuminated buttons are also used for menu navigation and control. The one from the right side (as you stand in front of MeshBox) is momentary type and its navigation function is "Back" and the one from the left is non-momentary and (although it looks like a power button but it is not) it is used to switch the rotary encoder (from left) between "Left/Right/Click" and "Volume Up/Down/Mute" functionalities. Their pins (Out and GND) are connected to the GPIO pins of Raspberry Pi. We will see more details later about that in GPIO_Table.
+These illuminated buttons are also used for menu navigation and control. The one from the right side (PB2 in electrical drawing) is momentary type and its navigation function is "Back" and the one from the left (PB1) is non-momentary and (although it looks like a power button but it is not) it is used to switch the rotary encoder (RE1) between "Left/Right/Click" and "Volume Up/Down/Mute" functionalities. Their pins (Out and GND) are connected to the GPIO pins of Raspberry Pi. We will see more details later about that in GPIO_Table.
 
 <hr>
 
