@@ -9,7 +9,6 @@ It was chosen over other similar SBCs, like Odroid and TinkerBoard, because of i
 In terms of RAM capacity, the 2GB RAM variant was used for this setup which should be plenty for running MeshBox's daily tasks.
 
 <br>
-<br>
 <hr>
 
 **Amplifier**
@@ -33,7 +32,6 @@ After many tests / auditions, the combination of these speakers with the AMP2 pr
 These speakers are rated for 50 Watts RMS power and 4 Ohm impedance.
 For connecting to HiFiBerry speaker outputs 1,5 mm2 OFC quality cable from DAP audio was used.
 
-<br>
 <hr>
 
 **LCD Display**
@@ -56,7 +54,6 @@ Its quality is decent but any other display in this price range will do the same
 The control of the menus is done with the help of two rotary encoders from Sparkfun. The one from the right side (as you stand in front of MeshBox) is used for Up/Down navigation and Click while the other one has a double functionality: depending on a position of a switch (later about that) can be used either as Left/Right navigation and Click, or as Volume Up/Down and Mute.
 Their pins (OutA, OutB, GND and Click) are connected to the GPIO pins of Raspberry Pi. We will see more details later about that in GPIO_Table.
 
-<br>
 <hr>
 
 **Pushbuttons / switches**
