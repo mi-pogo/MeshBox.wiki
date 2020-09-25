@@ -126,4 +126,4 @@ and add the following line:
 <br>
 then save with CTRL+O followed by Enter.
 <br>
-This will set the respective GPIO as inputs with pull-up resistors activated.
+This will set the respective GPIOs as inputs with pull-up resistors activated which is mandatory for MeshButtons program.
