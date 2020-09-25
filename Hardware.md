@@ -87,6 +87,7 @@ It provides 5V and up to 4A output current, therefore is plenty enough since the
 
 <br>
 <br>
+<br>
 <hr>
 
 <p align="center"><b>Electrical schematic of MeshBox</b></p>
