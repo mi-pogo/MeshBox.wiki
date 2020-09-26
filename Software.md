@@ -23,13 +23,13 @@ In order to be able to use the rotary encoders and push buttons with Kodi under 
 First thing first, LibreElec must be installed onto the Raspberry Pi. To get it done, the steps from LibreElec official site must be followed:
 https://libreelec.wiki/libreelec_usb-sd_creator
 <br>
-From there, **usb-sd_creator** executable must be downloaded and ran. Version depends on the platform you are using (Linux, Windows, Mac). Then Raspberry Pi4 must be chosen in the first step to select the version of LibreElec SD image and then follow the steps indicated by the program.
-Once it is finished and the Raspberry boot up with LibreElec there are several steps and settings that must be done in order to get MeshBox up and running.
+From there, **usb-sd_creator** executable must be downloaded for the platform being used (Linux, Windows, Mac) and then ran. Then, Raspberry Pi4 must be chosen in the first step to select the version of LibreElec SD image and then steps indicated by the program must be followed.
+Once it is finished, insert SD card into the Raspberry and power it up. After Raspberry will boot up with LibreElec then there are several steps and settings that must be done in order to get MeshBox up and running.
 
 First setting, SSH server must enabled in LibreElec. To do that go to:  SYSTEM -> LIBREELEC -> SERVICES -> Enable SSH and put it to Enable.
-Then, to connect to the system any SSH client, like Putty, can be used.
+To connect to the system any SSH client, like Putty, can be used.
 
-To do that, login via SSH to LibreElec system and input the default credentials (user: root, passw: libreelec).
+Connect to the IP of Raspberry via SSH to LibreElec system then login with the default credentials (user: root, passw: libreelec).
 In order to be able to change some system settings in LibreElec, first thing is is to mount /flash and /storage directories as Read/Write.
 <br>
 mount -o remount,rw /flash
