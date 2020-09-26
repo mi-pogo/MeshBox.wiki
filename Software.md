@@ -8,7 +8,6 @@ As player, Kodi was chosen due to its versatility, the variety of (audio) plugin
 
 As operating system, among all Kodi distributions, I chosed LibreElec because, based on its design philosophy: Just Enough OS for Kodi, it has a very low overhead => it runs well even on underpowered hardware. It is also a very stable platform and it has very short boot times.
 
-<br>
 <hr>
 
 **Rotary encoders and push buttons software**
