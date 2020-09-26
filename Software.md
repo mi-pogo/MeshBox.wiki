@@ -24,7 +24,7 @@ First thing first, LibreElec must be installed onto the Raspberry Pi. To get it 
 https://libreelec.wiki/libreelec_usb-sd_creator
 <br>
 From there, **usb-sd_creator** executable must be downloaded for the platform being used (Linux, Windows, Mac) and then ran. Then, Raspberry Pi4 must be chosen in the first step to select the version of LibreElec SD image and then steps indicated by the program must be followed.
-Once it is finished, insert SD card into the Raspberry and power it up. After Raspberry will boot up with LibreElec then there are several steps and settings that must be done in order to get MeshBox up and running.
+Once it is finished, insert SD card into the Raspberry and power it up. After Raspberry boots up with LibreElec there are several steps and settings that must be done in order to get MeshBox up and running.
 
 First setting, SSH server must enabled in LibreElec. To do that go to:  SYSTEM -> LIBREELEC -> SERVICES -> Enable SSH and put it to Enable.
 To connect to the system any SSH client, like Putty, can be used.
@@ -57,7 +57,7 @@ then save with CTRL+O followed by Enter.
 
 **Setting up integrated Bluetooth as A2DP Sink.**
 
-The following the steps from LibreElec site, only from section **Bluetooth Audio Receiving**, must be performed:
+The steps from LibreElec site, only from section **Bluetooth Audio Receiving**, must be performed:
 <br>
 https://wiki.libreelec.tv/pulseaudio
 <br>
