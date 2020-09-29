@@ -21,4 +21,4 @@ The functions of the MeshBox can be controlled in various ways:
 
 Control via display's touchscreen is currently not available because there is no driver support from the manufacturer for LibreElec, only for Raspbian. In order to make this functionality available for the MeshBox, I will try, in the future, to port the touchscreen driver from Raspbian to LibreElec.
 
-<a href="https://github.com/mi-pogo/MeshBox/wiki/1.-Hardware"> >> Hardware </a>
+<a href="https://github.com/mi-pogo/MeshBox/wiki/1.-Hardware"> >> Next</a>
